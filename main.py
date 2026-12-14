@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry I'm late — Google Maps said twelve minutes, but it didn't account for the goose. The goose had demands."
+LINE = "Sorry I'm late. Google Maps didn't account for the goose. The goose had demands."
 
 
 def main():
